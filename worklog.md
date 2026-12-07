@@ -15,7 +15,7 @@ Center the main README opening.
 
 ## Unfinished work
 
-- [ ] Publish and verify the centered main README opening.
+- [x] Publish and verify the centered main README opening.
 
 ## Decisions
 
@@ -23,4 +23,4 @@ Center the main README opening.
 
 ## State
 
-The main README alignment update is prepared.
+The centered main README opening was published and verified on `main`. Only Markdown alignment was changed in the README.
