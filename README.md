@@ -1,10 +1,18 @@
+<div align="center">
+
 # Vision Transformer in PyTorch
+
+</div>
 
 > **Problem.** How can a Transformer classify an image once the pixels are represented as a sequence?
 >
 > **Answer.** Split the image into patches and learn an embedding for each patch. Add positional embeddings and a classification token, then run self-attention over the full sequence. A linear layer turns the final classification token into class logits.
 
+<div align="center">
+
 **Explore the implementation** · [CIFAR-10 notebook](VIT.ipynb) · [Saved training run](VIT_from_Scratch_Pytorch._CIFAR_10ipynb) · [Tiny ImageNet experiment](VIT_Mini_ImageNetSEt%20%281%29.py)
+
+</div>
 
 ## From pixels to classes
 
